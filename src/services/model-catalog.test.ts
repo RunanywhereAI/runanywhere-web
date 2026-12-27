@@ -94,7 +94,8 @@ describe('Web catalog integrity', () => {
     ]);
     for (const entry of bonsai) {
       expect(entry.name).toMatch(/^PrismML Bonsai .* 1-bit Q1_0/);
-      expect(entry.supportsThinking).toBe(true);
+      // Only the 27B has a thinking switch in its chat template.
+      expect(entry.supportsThinking ?? false).toBe(entry.id === 'bonsai-27b-q1_0');
     }
 
     // Only the 27B flagship is WASM32-gated; the other three run in-browser.
