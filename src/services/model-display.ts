@@ -336,7 +336,7 @@ const ORG_MATCHERS: ReadonlyArray<{
   // matched only the Llama family.
   { key: 'meta', name: 'Meta', test: /llama|muse-glimmer|muse_glimmer/ },
   { key: 'alibaba', name: 'Alibaba', test: /qwen/ },
-  { key: 'liquid', name: 'Liquid AI', test: /lfm2/ },
+  { key: 'liquid', name: 'Liquid AI', test: /lfm/ },
   { key: 'mistral', name: 'Mistral AI', test: /mistral|ministral/ },
   { key: 'hugging-face', name: 'Hugging Face', test: /smollm|smolvlm/ },
   { key: 'openai', name: 'OpenAI', test: /whisper/ },

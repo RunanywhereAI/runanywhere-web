@@ -699,6 +699,184 @@ const CATALOG: readonly CatalogEntry[] = [
     ],
   },
 
+  // --- Added December 2026. These need the llama.cpp engine of an SDK release after 0.20.34. ---
+  {
+    id: 'lfm2.5-350m-q4_k_m',
+    name: 'LiquidAI LFM2.5 350M Q4_K_M',
+    description: 'Small and quick chat model from Liquid AI.',
+    category: ModelCategory.MODEL_CATEGORY_LANGUAGE,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/resolve/657e078c94084481950a2d555a941481f715536b/LFM2.5-350M-Q4_K_M.gguf',
+    downloadSizeBytes: 229_312_224,
+    memoryRequiredBytes: 500_000_000,
+    contextLength: 4096,
+  },
+  {
+    id: 'lfm2.5-1.2b-jp-202606-q4_k_m',
+    name: 'LiquidAI LFM2.5 1.2B Japanese Q4_K_M',
+    description: 'Liquid AI chat model tuned for Japanese.',
+    category: ModelCategory.MODEL_CATEGORY_LANGUAGE,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-202606-GGUF/resolve/448ba3f7d408c2f5c32cec8038612f7c1ed9f054/LFM2.5-1.2B-JP-202606-Q4_K_M.gguf',
+    downloadSizeBytes: 730_894_624,
+    memoryRequiredBytes: 1_000_000_000,
+    contextLength: 4096,
+  },
+  {
+    id: 'lfm3-1.7b-q4_k_m',
+    name: 'LiquidAI LFM3 1.7B Q4_K_M',
+    description: 'Newest small reasoning model from Liquid AI.',
+    category: ModelCategory.MODEL_CATEGORY_LANGUAGE,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q4_K_M.gguf',
+    downloadSizeBytes: 1_099_627_808,
+    memoryRequiredBytes: 1_400_000_000,
+    contextLength: 4096,
+    supportsThinking: true,
+  },
+  {
+    id: 'ternary-bonsai-2-2b-q2_0',
+    name: 'PrismML Bonsai 2 2B Q2_0',
+    description: 'Qwen3.5 2B with ternary weights, in about half a gigabyte.',
+    category: ModelCategory.MODEL_CATEGORY_LANGUAGE,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/a6032a5089ac27e96be3a80c7b42d1ad0bd89887/Ternary-Bonsai-2-2B-Q2_0.gguf',
+    downloadSizeBytes: 546_689_504,
+    memoryRequiredBytes: 950_000_000,
+    contextLength: 4096,
+    supportsThinking: true,
+  },
+  {
+    id: 'ternary-bonsai-2-4b-q2_0',
+    name: 'PrismML Bonsai 2 4B Q2_0',
+    description: 'Qwen3.5 4B with ternary weights.',
+    category: ModelCategory.MODEL_CATEGORY_LANGUAGE,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-gguf/resolve/50ebba61be85e5be07e8083db468ace0fc1bac43/Ternary-Bonsai-2-4B-Q2_0.gguf',
+    downloadSizeBytes: 1_212_103_520,
+    memoryRequiredBytes: 1_700_000_000,
+    contextLength: 4096,
+    supportsThinking: true,
+  },
+  {
+    id: 'qwen3.5-0.8b-vl-q4_0',
+    name: 'Qwen3.5 0.8B with images Q4_0',
+    description: 'Smallest Qwen3.5 that reads images.',
+    category: ModelCategory.MODEL_CATEGORY_MULTIMODAL,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/resolve/1c0b5292de5ccd62235595d1557c0d70d46c3d9d/Qwen3.5-0.8B-Q4_0.gguf',
+    downloadSizeBytes: 770_382_400,
+    memoryRequiredBytes: 1_250_000_000,
+    contextLength: 4096,
+    files: [
+      {
+        url: 'https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/resolve/1c0b5292de5ccd62235595d1557c0d70d46c3d9d/Qwen3.5-0.8B-Q4_0.gguf',
+        filename: 'Qwen3.5-0.8B-Q4_0.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_PRIMARY_MODEL,
+        sizeBytes: 563_036_064,
+      },
+      {
+        url: 'https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/resolve/1c0b5292de5ccd62235595d1557c0d70d46c3d9d/mmproj-Qwen3.5-0.8B-BF16.gguf',
+        filename: 'mmproj-Qwen3.5-0.8B-BF16.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_VISION_PROJECTOR,
+        sizeBytes: 207_346_336,
+      },
+    ],
+  },
+  {
+    id: 'ternary-bonsai-2-2b-vl-q2_0',
+    name: 'PrismML Bonsai 2 2B with images Q2_0',
+    description: 'Ternary Qwen3.5 2B that reads images.',
+    category: ModelCategory.MODEL_CATEGORY_MULTIMODAL,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/a6032a5089ac27e96be3a80c7b42d1ad0bd89887/Ternary-Bonsai-2-2B-Q2_0.gguf',
+    downloadSizeBytes: 1_218_062_336,
+    memoryRequiredBytes: 1_700_000_000,
+    contextLength: 4096,
+    files: [
+      {
+        url: 'https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/a6032a5089ac27e96be3a80c7b42d1ad0bd89887/Ternary-Bonsai-2-2B-Q2_0.gguf',
+        filename: 'Ternary-Bonsai-2-2B-Q2_0.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_PRIMARY_MODEL,
+        sizeBytes: 546_689_504,
+      },
+      {
+        url: 'https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf/resolve/a6032a5089ac27e96be3a80c7b42d1ad0bd89887/Ternary-Bonsai-2-2B-mmproj-BF16.gguf',
+        filename: 'Ternary-Bonsai-2-2B-mmproj-BF16.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_VISION_PROJECTOR,
+        sizeBytes: 671_372_832,
+      },
+    ],
+  },
+  {
+    id: 'lfm2.5-vl-450m-q4_k_m',
+    name: 'LiquidAI LFM2.5-VL 450M Q4_K_M',
+    description: 'Smallest Liquid AI model that reads images.',
+    category: ModelCategory.MODEL_CATEGORY_MULTIMODAL,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/1abed04b6fe71314d8c446a1371c03d7c332266d/LFM2.5-VL-450M-Q4_K_M.gguf',
+    downloadSizeBytes: 419_619_232,
+    memoryRequiredBytes: 700_000_000,
+    contextLength: 4096,
+    files: [
+      {
+        url: 'https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/1abed04b6fe71314d8c446a1371c03d7c332266d/LFM2.5-VL-450M-Q4_K_M.gguf',
+        filename: 'LFM2.5-VL-450M-Q4_K_M.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_PRIMARY_MODEL,
+        sizeBytes: 229_313_568,
+      },
+      {
+        url: 'https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/1abed04b6fe71314d8c446a1371c03d7c332266d/mmproj-LFM2.5-VL-450m-BF16.gguf',
+        filename: 'mmproj-LFM2.5-VL-450m-BF16.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_VISION_PROJECTOR,
+        sizeBytes: 190_305_664,
+      },
+    ],
+  },
+  {
+    id: 'lfm3-vl-2b-q4_k_m',
+    name: 'LiquidAI LFM3-VL 2B Q4_K_M',
+    description: 'Newest Liquid AI model that reads images.',
+    category: ModelCategory.MODEL_CATEGORY_MULTIMODAL,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/resolve/1add221a5ea6c047fcf1eaaf2d247939d7cf8849/LFM3-VL-2B-Q4_K_M.gguf',
+    downloadSizeBytes: 1_478_623_840,
+    memoryRequiredBytes: 1_900_000_000,
+    contextLength: 4096,
+    files: [
+      {
+        url: 'https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/resolve/1add221a5ea6c047fcf1eaaf2d247939d7cf8849/LFM3-VL-2B-Q4_K_M.gguf',
+        filename: 'LFM3-VL-2B-Q4_K_M.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_PRIMARY_MODEL,
+        sizeBytes: 1_099_627_808,
+      },
+      {
+        url: 'https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/resolve/1add221a5ea6c047fcf1eaaf2d247939d7cf8849/mmproj-LFM3-VL-2B-BF16.gguf',
+        filename: 'mmproj-LFM3-VL-2B-BF16.gguf',
+        role: ModelFileRole.MODEL_FILE_ROLE_VISION_PROJECTOR,
+        sizeBytes: 378_996_032,
+      },
+    ],
+  },
+
   // ---------- STT (Sherpa-ONNX) ----------
 
   // --- Nemotron (NVIDIA) ---
@@ -927,6 +1105,20 @@ const CATALOG: readonly CatalogEntry[] = [
       'https://huggingface.co/mykor/llama-nemotron-embed-1b-v2-GGUF/resolve/bf7c9832b1d76f86777379e58b7b74805ee58006/llama-nemotron-embed-1B-v2-Q4_K_M.gguf',
     downloadSizeBytes: 807_690_624,
     memoryRequiredBytes: 1_100_000_000,
+  },
+
+  // --- EmbeddingGemma (Google) ---
+  {
+    id: 'embeddinggemma-2-q4_k_xl',
+    name: 'Google EmbeddingGemma 2 Q4_K_XL',
+    description: 'Google 768-dimensional text embeddings for document search.',
+    category: ModelCategory.MODEL_CATEGORY_EMBEDDING,
+    framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
+    format: ModelFormat.MODEL_FORMAT_GGUF,
+    downloadUrl:
+      'https://huggingface.co/unsloth/embeddinggemma-2-GGUF/resolve/031f0d4b35536f69ab3509d4893c923264fcf253/embeddinggemma-2-UD-Q4_K_XL.gguf',
+    downloadSizeBytes: 175_673_856,
+    memoryRequiredBytes: 450_000_000,
   },
 
   // --- MiniLM (sentence-transformers) ---
