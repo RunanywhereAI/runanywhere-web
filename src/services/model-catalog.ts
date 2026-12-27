@@ -255,7 +255,7 @@ const CATALOG: readonly CatalogEntry[] = [
     id: 'bonsai-1.7b-q1_0',
     name: 'PrismML Bonsai 1.7B 1-bit Q1_0',
     description:
-      'PrismML Bonsai 1-bit (Q1_0) — smallest in-browser size (~248 MB). Fast chat with thinking mode.',
+      'PrismML Bonsai 1-bit (Q1_0) — smallest in-browser size (~248 MB). Fast chat.',
     category: ModelCategory.MODEL_CATEGORY_LANGUAGE,
     framework: InferenceFramework.INFERENCE_FRAMEWORK_LLAMA_CPP,
     format: ModelFormat.MODEL_FORMAT_GGUF,
@@ -264,7 +264,7 @@ const CATALOG: readonly CatalogEntry[] = [
     downloadSizeBytes: 248_302_272,
     memoryRequiredBytes: 350_000_000,
     contextLength: 4096,
-    supportsThinking: true,
+    // Wrote no reasoning when tested, and has no thinking switch.
   },
   {
     id: 'bonsai-4b-q1_0',
@@ -279,7 +279,7 @@ const CATALOG: readonly CatalogEntry[] = [
     downloadSizeBytes: 572_270_624,
     memoryRequiredBytes: 700_000_000,
     contextLength: 4096,
-    supportsThinking: true,
+    // Wrote no reasoning when tested, and has no thinking switch.
   },
   {
     id: 'bonsai-8b-q1_0',
@@ -294,7 +294,7 @@ const CATALOG: readonly CatalogEntry[] = [
     downloadSizeBytes: 1_158_654_496,
     memoryRequiredBytes: 1_400_000_000,
     contextLength: 4096,
-    supportsThinking: true,
+    // Always thinks and has no switch for it, so it does not claim one.
   },
   {
     // EXPERIMENTAL flagship size. Download/load are gated by
