@@ -454,7 +454,7 @@ const CATALOG: readonly CatalogEntry[] = [
     downloadSizeBytes: 730_895_360,
     memoryRequiredBytes: 891_692_339,
     contextLength: 4096,
-    supportsThinking: true,
+    // Always thinks and has no switch for it, so it does not claim one.
   },
   {
     id: 'lfm2.5-2.6b-q4_k_m',
@@ -468,7 +468,7 @@ const CATALOG: readonly CatalogEntry[] = [
     downloadSizeBytes: 1_674_455_040,
     memoryRequiredBytes: 2_042_835_148,
     contextLength: 4096,
-    supportsThinking: true,
+    // Always thinks and has no switch for it, so it does not claim one.
   },
   {
     id: 'gemma-4-e4b-it-q4_k_m',
